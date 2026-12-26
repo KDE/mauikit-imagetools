@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the mauikit-imagetools package.
 #
 # SPDX-FileCopyrightText: 2025 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: mauikit-imagetools\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:51+0000\n"
-"PO-Revision-Date: 2025-06-07 17:05+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -67,8 +68,8 @@ msgid ""
 "Before closing the editor, do you want to apply the changes made to the "
 "image or discard them? Pick cancel to return to the editor."
 msgstr ""
-"Vai vēlaties pirms redaktora aizvēršanas pielietot attēlam veiktās izmaiņas "
-"vai tās noraidīt? Spiediet uz „atcelt“, lai atgrieztos redaktorā."
+"Vai vēlaties pirms redaktora aizvēršanas lietot attēlam veiktās izmaiņas vai "
+"tās atmest? Spiediet „Atcelt“, lai atgrieztos redaktorā."
 
 #: src/code/modules/editor/src/controls/ImageEditor.qml:251
 #, kde-format
@@ -94,7 +95,7 @@ msgstr "Apmale"
 #, kde-format
 msgctxt "@action:button Change image brightness"
 msgid "Brightness"
-msgstr "Gaišums"
+msgstr "Spilgtums"
 
 #: src/code/modules/editor/src/controls/private/ColourBar.qml:94
 #, kde-format
@@ -209,7 +210,7 @@ msgstr "Vai tiešām vēlaties noņemt „Exif“ birku „%1“?"
 #: src/controls.6/ImageInfoDialog.qml:171
 #, kde-format
 msgid "Could not remove the tag"
-msgstr "Birkas noņemšanas neizdevās"
+msgstr "Birkas noņemšana neizdevās"
 
 #: src/controls.6/ImageInfoDialog.qml:192
 #, kde-format
@@ -240,7 +241,7 @@ msgstr "Neizdevās saglabāt GPS datus"
 #: src/controls.6/ImageInfoDialog.qml:287
 #, kde-format
 msgid "Details"
-msgstr "Informācija"
+msgstr "Sīkāka informācija"
 
 #: src/controls.6/ImageInfoDialog.qml:288
 #, kde-format
